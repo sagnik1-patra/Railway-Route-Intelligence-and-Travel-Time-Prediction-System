@@ -1,0 +1,182 @@
+project_name: Railway Route Intelligence and Travel Time Prediction System
+optimisation_algorithm: Artificial Immune System - Clonal Selection
+dataset: Train_details_22122017.csv
+problem_type: Regression
+target_variable: Journey_Duration_Minutes
+target_unit: Minutes
+prediction_type: Scheduled journey duration
+random_state: 42
+processed_records: 167591
+training_samples: 107417
+validation_samples: 27094
+testing_samples: 33080
+features:
+- SEQ
+- Distance
+- Segment_Distance
+- Total_Route_Distance
+- Total_Stations
+- Remaining_Distance
+- Route_Progress
+- Source_Departure_Minutes
+- Departure_Hour
+- Station Code
+- Source Station
+- Destination Station
+numeric_features:
+- SEQ
+- Distance
+- Segment_Distance
+- Total_Route_Distance
+- Total_Stations
+- Remaining_Distance
+- Route_Progress
+- Source_Departure_Minutes
+- Departure_Hour
+categorical_features:
+- Station Code
+- Source Station
+- Destination Station
+split_strategy: GroupShuffleSplit by Train No
+selection_metric: Validation RMSE
+best_ml_model: Random Forest
+best_overall_model: Random Forest
+best_parameters:
+  Decision Tree:
+    max_depth: 10
+    min_samples_split: 10
+    min_samples_leaf: 10
+  Random Forest:
+    n_estimators: 100
+    max_depth: 25
+    min_samples_split: 5
+    min_samples_leaf: 5
+    max_features: 0.6
+  Extra Trees:
+    n_estimators: 150
+    max_depth: 25
+    min_samples_split: 10
+    min_samples_leaf: 5
+    max_features: 1.0
+  Gradient Boosting:
+    n_estimators: 150
+    max_depth: 4
+    learning_rate: 0.15
+    subsample: 0.8
+  XGBoost:
+    n_estimators: 200
+    max_depth: 5
+    learning_rate: 0.05
+    subsample: 1.0
+    colsample_bytree: 0.7
+    reg_lambda: 5.0
+  Artificial Neural Network:
+    units_1: 256
+    units_2: 128
+    units_3: 16
+    dropout: 0.1
+    learning_rate: 0.001
+    batch_size: 128
+ais_configuration:
+  population_size: 6
+  generations: 4
+  selected_antibodies: 3
+  clones_per_antibody: 2
+  mutation_rate: 0.35
+  search_samples: 25000
+  fitness_function: Minimise validation RMSE
+  affinity_function: 1 / (1 + RMSE)
+ann_configuration:
+  units_1: 256
+  units_2: 128
+  units_3: 16
+  dropout: 0.1
+  learning_rate: 0.001
+  batch_size: 128
+ann_epochs_completed: 20
+validation_results:
+- Model: Linear Regression
+  R2_Score: 0.9821422100067139
+  R2_Percentage: 98.21422100067139
+  MAE: 42.66080093383789
+  MSE: 6179.55810546875
+  RMSE: 78.6101654079722
+- Model: Decision Tree
+  R2_Score: 0.9809748702762533
+  R2_Percentage: 98.09748702762533
+  MAE: 39.280048521707734
+  MSE: 6583.5129301980805
+  RMSE: 81.13884969728176
+- Model: Random Forest
+  R2_Score: 0.9843309305912342
+  R2_Percentage: 98.43309305912342
+  MAE: 33.78879653314248
+  MSE: 5422.171756759254
+  RMSE: 73.63539744415897
+- Model: Extra Trees
+  R2_Score: 0.9841248621339486
+  R2_Percentage: 98.41248621339486
+  MAE: 34.20355259574255
+  MSE: 5493.480303546849
+  RMSE: 74.11801605242042
+- Model: Gradient Boosting
+  R2_Score: 0.9837877007974561
+  R2_Percentage: 98.37877007974562
+  MAE: 35.81128193555889
+  MSE: 5610.1526232940505
+  RMSE: 74.90095208536438
+- Model: XGBoost
+  R2_Score: 0.9839957356452942
+  R2_Percentage: 98.39957356452942
+  MAE: 36.43593978881836
+  MSE: 5538.1611328125
+  RMSE: 74.4188224363467
+- Model: Artificial Neural Network
+  R2_Score: 0.9842749834060669
+  R2_Percentage: 98.42749834060669
+  MAE: 36.21075439453125
+  MSE: 5441.529296875
+  RMSE: 73.76672215081133
+test_results:
+- Model: Linear Regression
+  R2_Score: 0.9851694703102112
+  R2_Percentage: 98.51694703102112
+  MAE: 41.68873596191406
+  MSE: 4685.21923828125
+  RMSE: 68.4486613330111
+- Model: Decision Tree
+  R2_Score: 0.980546629508887
+  R2_Percentage: 98.0546629508887
+  MAE: 40.44594007058918
+  MSE: 6145.64560751885
+  RMSE: 78.39416819839884
+- Model: Random Forest
+  R2_Score: 0.9869078575580753
+  R2_Percentage: 98.69078575580752
+  MAE: 33.758554015251626
+  MSE: 4136.027107897977
+  RMSE: 64.31195151679023
+- Model: Extra Trees
+  R2_Score: 0.987162435550646
+  R2_Percentage: 98.7162435550646
+  MAE: 33.715448001800375
+  MSE: 4055.6016555308743
+  RMSE: 63.68360586156279
+- Model: Gradient Boosting
+  R2_Score: 0.9859793814728935
+  R2_Percentage: 98.59793814728936
+  MAE: 35.945233149382375
+  MSE: 4429.348256394595
+  RMSE: 66.55334894950514
+- Model: XGBoost
+  R2_Score: 0.9860051274299622
+  R2_Percentage: 98.60051274299622
+  MAE: 37.08013153076172
+  MSE: 4421.22216796875
+  RMSE: 66.49227149051798
+- Model: Artificial Neural Network
+  R2_Score: 0.9862809181213379
+  R2_Percentage: 98.62809181213379
+  MAE: 36.92995834350586
+  MSE: 4334.08935546875
+  RMSE: 65.83380101033777

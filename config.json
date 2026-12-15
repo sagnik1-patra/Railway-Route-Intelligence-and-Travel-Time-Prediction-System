@@ -1,0 +1,220 @@
+{
+    "project_name": "Railway Route Intelligence and Travel Time Prediction System",
+    "dataset": "Train_details_22122017.csv",
+    "problem_type": "Regression",
+    "target_variable": "Journey_Duration_Minutes",
+    "target_unit": "Minutes",
+    "prediction_type": "Scheduled journey duration",
+    "processed_records": 167591,
+    "training_samples": 107417,
+    "validation_samples": 27094,
+    "testing_samples": 33080,
+    "features": [
+        "SEQ",
+        "Distance",
+        "Segment_Distance",
+        "Total_Route_Distance",
+        "Total_Stations",
+        "Remaining_Distance",
+        "Route_Progress",
+        "Source_Departure_Minutes",
+        "Departure_Hour",
+        "Station Code",
+        "Source Station",
+        "Destination Station"
+    ],
+    "numeric_features": [
+        "SEQ",
+        "Distance",
+        "Segment_Distance",
+        "Total_Route_Distance",
+        "Total_Stations",
+        "Remaining_Distance",
+        "Route_Progress",
+        "Source_Departure_Minutes",
+        "Departure_Hour"
+    ],
+    "categorical_features": [
+        "Station Code",
+        "Source Station",
+        "Destination Station"
+    ],
+    "random_state": 42,
+    "split_strategy": "GroupShuffleSplit by Train No",
+    "selection_metric": "Validation RMSE",
+    "best_ml_model": "XGBoost",
+    "best_overall_model": "XGBoost",
+    "best_ml_parameters": {
+        "objective": "reg:squarederror",
+        "base_score": null,
+        "booster": null,
+        "callbacks": null,
+        "colsample_bylevel": null,
+        "colsample_bynode": null,
+        "colsample_bytree": 0.8,
+        "device": null,
+        "early_stopping_rounds": null,
+        "enable_categorical": false,
+        "eval_metric": null,
+        "feature_types": null,
+        "feature_weights": null,
+        "gamma": null,
+        "grow_policy": null,
+        "importance_type": null,
+        "interaction_constraints": null,
+        "learning_rate": 0.05,
+        "max_bin": null,
+        "max_cat_threshold": null,
+        "max_cat_to_onehot": null,
+        "max_delta_step": null,
+        "max_depth": 7,
+        "max_leaves": null,
+        "min_child_weight": null,
+        "missing": null,
+        "monotone_constraints": null,
+        "multi_strategy": null,
+        "n_estimators": 200,
+        "n_jobs": -1,
+        "num_parallel_tree": null,
+        "random_state": 42,
+        "reg_alpha": null,
+        "reg_lambda": null,
+        "sampling_method": null,
+        "scale_pos_weight": null,
+        "subsample": 0.8,
+        "tree_method": "hist",
+        "validate_parameters": null,
+        "verbosity": null
+    },
+    "validation_results": [
+        {
+            "Model": "Linear Regression",
+            "R2_Score": 0.9821422240544188,
+            "R2_Percentage": 98.21422240544187,
+            "MAE": 42.66079645120958,
+            "MSE": 6179.5583288754,
+            "RMSE": 78.61016682895031
+        },
+        {
+            "Model": "Decision Tree",
+            "R2_Score": 0.9761926717604432,
+            "R2_Percentage": 97.61926717604432,
+            "MAE": 41.984657830854204,
+            "MSE": 8238.35924245802,
+            "RMSE": 90.7654077413748
+        },
+        {
+            "Model": "Random Forest",
+            "R2_Score": 0.9839275513719649,
+            "R2_Percentage": 98.39275513719649,
+            "MAE": 33.974228818928985,
+            "MSE": 5561.758311195134,
+            "RMSE": 74.5771969920775
+        },
+        {
+            "Model": "Extra Trees",
+            "R2_Score": 0.9839803565712567,
+            "R2_Percentage": 98.39803565712567,
+            "MAE": 34.299100424908275,
+            "MSE": 5543.485441713133,
+            "RMSE": 74.4545864383997
+        },
+        {
+            "Model": "Gradient Boosting",
+            "R2_Score": 0.9843717918502338,
+            "R2_Percentage": 98.43717918502338,
+            "MAE": 36.07910338491095,
+            "MSE": 5408.032004185986,
+            "RMSE": 73.53932284285725
+        },
+        {
+            "Model": "XGBoost",
+            "R2_Score": 0.9848599784901018,
+            "R2_Percentage": 98.48599784901018,
+            "MAE": 34.22746367587228,
+            "MSE": 5239.098435659066,
+            "RMSE": 72.38161669691459
+        },
+        {
+            "Model": "Artificial Neural Network",
+            "R2_Score": 0.9843278220192888,
+            "R2_Percentage": 98.43278220192889,
+            "MAE": 36.605437160471034,
+            "MSE": 5423.247456315274,
+            "RMSE": 73.64270131055265
+        }
+    ],
+    "test_results": [
+        {
+            "Model": "Linear Regression",
+            "R2_Score": 0.9851694506410579,
+            "R2_Percentage": 98.51694506410578,
+            "MAE": 41.68874137490952,
+            "MSE": 4685.218973571281,
+            "RMSE": 68.44865939937232
+        },
+        {
+            "Model": "Decision Tree",
+            "R2_Score": 0.9770972272054134,
+            "R2_Percentage": 97.70972272054134,
+            "MAE": 42.262274993179346,
+            "MSE": 7235.36957718228,
+            "RMSE": 85.06097564207855
+        },
+        {
+            "Model": "Random Forest",
+            "R2_Score": 0.9856240157913578,
+            "R2_Percentage": 98.56240157913578,
+            "MAE": 34.749180682931275,
+            "MSE": 4541.614228031285,
+            "RMSE": 67.39149967192661
+        },
+        {
+            "Model": "Extra Trees",
+            "R2_Score": 0.9871579935709008,
+            "R2_Percentage": 98.71579935709008,
+            "MAE": 33.82544886253129,
+            "MSE": 4057.0049513413255,
+            "RMSE": 63.69462262500129
+        },
+        {
+            "Model": "Gradient Boosting",
+            "R2_Score": 0.9853891039172591,
+            "R2_Percentage": 98.5389103917259,
+            "MAE": 36.82333833898698,
+            "MSE": 4615.826824139926,
+            "RMSE": 67.93987653903947
+        },
+        {
+            "Model": "XGBoost",
+            "R2_Score": 0.9867859711846003,
+            "R2_Percentage": 98.67859711846003,
+            "MAE": 34.845544330633395,
+            "MSE": 4174.5330550347535,
+            "RMSE": 64.61062648693908
+        },
+        {
+            "Model": "Artificial Neural Network",
+            "R2_Score": 0.9863582222469224,
+            "R2_Percentage": 98.63582222469223,
+            "MAE": 37.125107739013515,
+            "MSE": 4309.666109800874,
+            "RMSE": 65.64804726570985
+        }
+    ],
+    "ann_configuration": {
+        "hidden_layers": [
+            256,
+            128,
+            64,
+            32
+        ],
+        "activation": "relu",
+        "output_activation": "softplus",
+        "optimizer": "Adam",
+        "learning_rate": 0.001,
+        "batch_size": 256,
+        "dropout": 0.2,
+        "epochs_completed": 24
+    }
+}

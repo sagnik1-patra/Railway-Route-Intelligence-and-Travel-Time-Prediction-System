@@ -1,0 +1,7 @@
+Model,Search_Validation_RMSE,Affinity,Best_Parameters
+Decision Tree,87.5620474209421,0.011291518535551968,"{""max_depth"": 10, ""min_samples_split"": 10, ""min_samples_leaf"": 10}"
+Random Forest,76.09905257654596,0.012970327994720478,"{""n_estimators"": 100, ""max_depth"": 25, ""min_samples_split"": 5, ""min_samples_leaf"": 5, ""max_features"": 0.6}"
+Extra Trees,75.8674927637099,0.013009400515689936,"{""n_estimators"": 150, ""max_depth"": 25, ""min_samples_split"": 10, ""min_samples_leaf"": 5, ""max_features"": 1.0}"
+Gradient Boosting,77.83295343454031,0.01268505055858854,"{""n_estimators"": 150, ""max_depth"": 4, ""learning_rate"": 0.15, ""subsample"": 0.8}"
+XGBoost,78.19561183939608,0.012626962236593861,"{""n_estimators"": 200, ""max_depth"": 5, ""learning_rate"": 0.05, ""subsample"": 1.0, ""colsample_bytree"": 0.7, ""reg_lambda"": 5.0}"
+Artificial Neural Network,75.24165171195905,0.013116190134206429,"{""units_1"": 256, ""units_2"": 128, ""units_3"": 16, ""dropout"": 0.1, ""learning_rate"": 0.001, ""batch_size"": 128}"
