@@ -1,0 +1,13 @@
+Feature,Importance
+categorical__Station Code,0.00018012586499962903
+numeric__Source_Departure_Minutes,0.0008072586105279844
+numeric__Departure_Hour,0.0008311967315045417
+categorical__Destination Station,0.0009213610609837817
+categorical__Source Station,0.0009429060265650648
+numeric__Segment_Distance,0.004398844145329555
+numeric__Total_Stations,0.01008448577045022
+numeric__Remaining_Distance,0.01195287788892405
+numeric__Route_Progress,0.06259703499018436
+numeric__SEQ,0.06933302660808195
+numeric__Total_Route_Distance,0.235224245053342
+numeric__Distance,0.6027266372491069
